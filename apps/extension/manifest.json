@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Sheetkeep",
+  "version": "0.1.0",
+  "description": "Password vault stored in your own Google Sheet.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sheetkeep"
+  },
+  "permissions": ["identity", "identity.email", "storage"],
+  "host_permissions": ["https://sheets.googleapis.com/*"],
+  "oauth2": {
+    "client_id": "REPLACED_AT_BUILD",
+    "scopes": ["https://www.googleapis.com/auth/drive.file"]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'"
+  }
+}

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output and test artifacts
+dist/
+build/
+coverage/
+.vitest/
+
+# Per-cloner OAuth client configuration. Never commit.
+config/credentials.json
+
+# Environment and secret material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.local
+
+# Logs and temporary files
+*.log

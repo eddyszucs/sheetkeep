@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "note": "Canonical Sheetkeep crypto vectors. Do not regenerate unless the format changes.",
+  "kdf": {
+    "algo": "PBKDF2-SHA256",
+    "iterations": 600000,
+    "salt": "ABEiM0RVZneImaq7zN3u/w==",
+    "passphrase": "correct horse battery staple"
+  },
+  "vaultCheck": {
+    "aad": "vault-check",
+    "plaintext": "sheetkeep-vault-check-v1",
+    "iv": "Dw4NDAsKCQgHBgUE",
+    "cell": "Dw4NDAsKCQgHBgUEziSAFBw5au0wJG5Wfwlda+ybmBcLGyV41J6Iarvt8Cunt6xC4bm7lA=="
+  },
+  "records": [
+    {
+      "id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+      "version": 1,
+      "schemaVersion": 1,
+      "aad": "1|f47ac10b-58cc-4372-a567-0e02b2c3d479|1",
+      "iv": "EBESExQVFhcYGRob",
+      "plaintext": {
+        "site": "example.com",
+        "email": "ada@example.com",
+        "username": "",
+        "password": "correct horse battery staple",
+        "comment": "Personal account"
+      },
+      "plaintextJson": "{\"site\":\"example.com\",\"email\":\"ada@example.com\",\"username\":\"\",\"password\":\"correct horse battery staple\",\"comment\":\"Personal account\"}",
+      "cell": "EBESExQVFhcYGRoboAHSOQTTgDTTSwtV/o3HY6BltOCsdrEvMW7I0oTjl1aOymtrqSR6cRR8BwIjpCFTS7sL3ljDtLzzQ1zrasngpj6M/yVWa9ETN0/Ltejl7DiPtyB5DRtOyiIIWf8nDKhFByo9wFSwVegtcDo+chRSPjBNg/qzrFQBMgIKqbmHhPb6GtzvGufqskDHEq6JB8XAAZS/Xh4="
+    },
+    {
+      "id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+      "version": 7,
+      "schemaVersion": 1,
+      "aad": "1|7c9e6679-7425-40de-944b-e07fc1f90ae7|7",
+      "iv": "ICEiIyQlJicoKSor",
+      "plaintext": {
+        "site": "192.168.1.1",
+        "email": "",
+        "username": "admin",
+        "password": "Tr0ub4dor&3",
+        "comment": ""
+      },
+      "plaintextJson": "{\"site\":\"192.168.1.1\",\"email\":\"\",\"username\":\"admin\",\"password\":\"Tr0ub4dor&3\",\"comment\":\"\"}",
+      "cell": "ICEiIyQlJicoKSorwqhp9/CQLx2xjPwXPqnJoIle0yvhYTYzBHIU6GkxzQw15w2tZtvxa8JyxgMqkl2r6jl9AyxsPCpzEk984qFZ7zcA6Z/oS2+aO0kdAHsKaep/fLxfxDb7f/cnLCftqnQC38LJriKZkFbCuw=="
+    }
+  ],
+  "tamper": {
+    "recordId": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "cell": "EBESExQVFhcYGRoboAHSOQTTgDTTSwtV/o3HY6BltOCsdrEvMW7I0oTjl1aOymtrqSR6cRR8BwIjpCFTS7sL3ljDtLzzQ1zrasngpj6M/yVWa9ETN0/Ltejl7DiPtyB5DRtOyiIIWf8nDKhFByo9wFSwVegtcDo+chRSPjBNg/qzrFQBMgIKqbmHhPb6GtzvGufqskDHEq6JB8XAAZS/Xh4="
+  }
+}
