@@ -23,7 +23,7 @@
     "vectors": "node scripts/generate-vectors.mjs"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
+    "@eslint/js": "^10.0.1",
     "@types/chrome": "^0.3.10",
     "@types/node": "^22.15.0",
     "@vitejs/plugin-vue": "^5.2.4",
